@@ -1,0 +1,11 @@
+[
+    {
+        "text": 12345,
+        "badge": 12,
+        "knob": 24,
+        "rating": 48,
+        "slider": 96,
+        "progressBar": 100,
+        "currency": 200
+    }
+]
